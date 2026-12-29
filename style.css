@@ -1,0 +1,51 @@
+:root{--ink:#1b2a41;--soft:#56657a;--line:#cbd6e2;--edge:#6f8fae;--page:#edf3ee;--red:#c9302c;--green:#1d7a4c;--blue:#1f5fa8;--sun:#ffd23f}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--page);color:var(--ink);font:17px/1.55 "Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere;-webkit-text-size-adjust:100%}
+h1,h2,p,ol{margin:0;padding:0}ol{list-style:none}
+button,input,select{font:inherit;color:inherit}
+button{min-height:46px;border:0;border-radius:10px;cursor:pointer;touch-action:manipulation}
+button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+button:disabled{opacity:.5;cursor:default}
+.main{background:var(--sun);font-weight:700;font-size:19px;padding:10px 26px}
+.sub{background:#fff;box-shadow:inset 0 0 0 2px var(--blue);color:var(--blue);font-weight:700;padding:8px 18px}
+.link{background:none;color:var(--blue);padding:6px 8px;text-decoration:underline;text-underline-offset:4px}
+.o{color:var(--green)}.x{color:var(--red)}
+
+/* 처음 화면 */
+.home{max-width:820px;margin:0 auto;padding:clamp(28px,7vh,72px) 20px 40px}
+.home h1{font-size:clamp(30px,6vw,44px);line-height:1.2;margin-bottom:24px}
+.units{display:grid;gap:10px}.units button{display:grid;grid-template-columns:130px minmax(0,1fr) auto;gap:12px;align-items:center;text-align:left;background:#fff;padding:18px 20px}
+.units b{font-size:25px}.units span{font-weight:700;font-size:19px}.units small{display:block;font-weight:400;font-size:16px;color:var(--soft)}.units em{font-style:normal;font-weight:700;color:var(--blue)}
+.now button{background:var(--sun)}.now em,.now small{color:var(--ink)}
+.end{background:var(--sun);border-radius:14px;padding:18px 22px;font-size:22px;font-weight:700}
+summary{padding:14px 4px;cursor:pointer;color:var(--soft)}
+.parent{margin-top:40px;border-top:1px solid var(--edge)}.parent h2{font-size:20px;margin:26px 0 6px}
+.line{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin:8px 0}
+.line input,select{flex:1 1 130px;min-height:46px;border:2px solid var(--edge);border-radius:10px;padding:6px 12px;background:#fff}
+.rec li{padding:12px 0;border-top:1px solid var(--line)}.rec small{display:block;color:var(--soft)}.did{display:block;background:#fff;border:1px solid var(--edge);border-radius:6px;width:230px;max-width:100%}.did.ko{width:380px}
+mark{background:#fff0b8;padding:2px 8px;border-radius:6px}.ver{margin-top:24px;color:var(--soft);font-size:15px}
+
+/* 시험지 */
+.paper{max-width:1180px;margin:0 auto;padding:0 16px 60px}
+/* 왼손잡이가 쓰다가 누르지 않게 왼쪽 끝에는 버튼을 두지 않는다. */
+.bar{position:sticky;top:0;z-index:5;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(min-content,1fr);gap:8px 12px;align-items:center;background:var(--page);padding:10px 0;padding-top:calc(10px + env(safe-area-inset-top));border-bottom:1px solid var(--line)}
+.bar button{white-space:nowrap}.who{justify-self:start;background:var(--green);color:#fff;border-radius:10px;padding:6px 16px;font-size:19px}.back{background:none;color:var(--blue);font-weight:700;padding:8px 12px}.right{display:flex;gap:12px;align-items:center;justify-content:flex-end}
+.tools{display:flex;gap:4px;background:#fff;border-radius:12px;padding:4px}.tools button{background:none;padding:6px 16px;font-weight:700}.tools button[aria-pressed=true]{background:var(--ink);color:#fff}
+.msg{padding:12px 2px;min-height:50px}.msg strong,.msg b{color:var(--red)}
+.note{background:var(--sun);border-radius:14px;padding:20px 24px;margin:14px 0}.note h2{font-size:clamp(23px,3.4vw,32px);line-height:1.35;margin:4px 0 6px}.note .main{background:var(--ink);color:#fff;margin-top:14px}
+.sheet{background:#fff;border:2px solid var(--ink)}.sheet h1{font-size:26px;padding:12px 20px 0}.tense{color:var(--soft);padding:0 20px 12px}
+.row{display:grid;grid-template-columns:104px minmax(0,1fr);border-top:2px solid var(--ink)}.row.bad{background:#fff1ef}
+.no{position:relative;display:grid;place-items:center;border-right:1px solid var(--edge);min-height:104px}.no>*{grid-area:1/1}.no span{z-index:1;pointer-events:none;font-size:27px;font-weight:700}.no i{font:700 78px/1 Arial,sans-serif;opacity:.42}
+.q{padding:12px 18px}.en{font:25px/1.5 Georgia,"Times New Roman",serif}.ko{font-size:18px;color:var(--soft)}.row p.ko{margin-top:4px}
+.word{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center}.word>b{flex:0 0 210px}.sign{flex:0 0 72px;text-align:center;font:700 22px/1.2 "Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif}.sign small{display:block;font-weight:400;font-size:15px;color:var(--soft)}
+.blank{white-space:nowrap}.blank>b{font-size:32px;margin-right:3px}
+.ink{display:inline-block;touch-action:none;cursor:crosshair;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.ink.en,.ink.ko{border:2px solid #33465f;border-radius:4px;max-width:calc(100% - 26px);margin:4px 2px}
+.ink.en{width:292px;aspect-ratio:460/170;vertical-align:-39px}.ink.ko{width:480px;aspect-ratio:900/150}
+.ink.mark{width:102px;height:102px}
+.penonly .ink{touch-action:pan-y pinch-zoom}.ink.still{touch-action:auto;cursor:auto}.busy .ink{pointer-events:none;opacity:.6}
+.st-mark .no{background:#fffbe6}
+.tell{font-weight:700;color:var(--red);padding-top:6px}.tell.good{color:var(--green)}
+#say{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translateX(-50%);width:max-content;max-width:90vw;background:var(--ink);color:#fff;border-radius:12px;padding:12px 20px;visibility:hidden;z-index:9}#say.on{visibility:visible}
+dialog{border:0;border-radius:16px;padding:24px;width:min(460px,92vw);color:var(--ink)}dialog::backdrop{background:#1b2a41b3}dialog form{display:grid;gap:12px}dialog h2{font-size:21px}dialog input{min-height:50px;width:100%;border:2px solid var(--edge);border-radius:10px;padding:6px 14px;font-size:20px}
+@media(max-width:620px){.bar{grid-template-columns:minmax(0,1fr) auto}.right{grid-column:1/-1;justify-content:space-between}.tools button{padding:6px 10px}.row{grid-template-columns:72px minmax(0,1fr)}.ink.mark{width:70px;height:70px}.no i{font-size:54px}.q{padding:10px}.units button{grid-template-columns:minmax(0,1fr) auto}.units em{grid-column:1/-1}.word>b{flex-basis:100%}}
